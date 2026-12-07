@@ -29,7 +29,7 @@ O projeto foi preparado para três músicas:
 - Abracadabra
 - Poker Face
 
-Atualmente, a fase Telephone está disponível para jogar.
+O jogador começa por Telephone e desbloqueia as próximas músicas conforme conclui cada fase.
 
 ## Jogo online
 
@@ -40,5 +40,4 @@ https://mariakurukava.itch.io/gagas-runway-flight
 ## Autora
 
 Maria Fernanda Faria Kurukava  
-RA: 841877  
 Engenharia de Software - UNAERP
