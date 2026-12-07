@@ -7,6 +7,10 @@ public class GagaVoo : MonoBehaviour
     [SerializeField] private float forcaVoo = 6f;
     [SerializeField] private float gravidade = 1.8f;
 
+    [SerializeField] private Texture2D imagemInicio;
+    [SerializeField] private GerenciadorMusica gerenciadorMusica;
+    [SerializeField, Range(0f, 1f)] private float posicaoHorizontal = 0.24f;
+
     private Rigidbody2D rb;
 
     public static bool jogoComecou = false;
@@ -20,6 +24,18 @@ public class GagaVoo : MonoBehaviour
         // Gaga começa completamente parada.
         rb.gravityScale = 0f;
         rb.linearVelocity = Vector2.zero;
+    }
+
+    void Start()
+    {
+        Camera cameraDaFase = Camera.main;
+        if (cameraDaFase == null)
+            return;
+
+        Vector3 viewport = cameraDaFase.WorldToViewportPoint(transform.position);
+        viewport.x = posicaoHorizontal;
+        Vector3 posicao = cameraDaFase.ViewportToWorldPoint(viewport);
+        rb.position = new Vector2(posicao.x, rb.position.y);
     }
 
     void Update()
@@ -42,6 +58,10 @@ public class GagaVoo : MonoBehaviour
 
     void ComecarJogo()
     {
+        if (gerenciadorMusica != null && !gerenciadorMusica.AudioPronto)
+            return;
+
+        gerenciadorMusica?.ComecarMusica();
         jogoComecou = true;
 
         rb.gravityScale = gravidade;
@@ -61,7 +81,7 @@ public class GagaVoo : MonoBehaviour
 
     void OnGUI()
     {
-        if (jogoComecou)
+        if (jogoComecou || Time.timeScale == 0f)
             return;
 
         GUIStyle estilo = new GUIStyle(GUI.skin.label);
@@ -80,6 +100,18 @@ public class GagaVoo : MonoBehaviour
             largura,
             altura
         );
+
+        if (gerenciadorMusica != null && !gerenciadorMusica.AudioPronto)
+        {
+            GUI.Label(area, "CARREGANDO MÚSICA...", estilo);
+            return;
+        }
+
+        if (imagemInicio != null)
+        {
+            GUI.DrawTexture(area, imagemInicio, ScaleMode.ScaleToFit);
+            return;
+        }
 
         GUI.Label(
             area,

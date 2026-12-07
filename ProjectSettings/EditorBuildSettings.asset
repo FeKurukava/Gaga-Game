@@ -5,17 +5,26 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/Menu.unity
     guid: c1233c06a8976194099b878773048716
   - enabled: 1
+    path: Assets/Scenes/Apelido.unity
+    guid: 02e8fa92a8cc4119b8d4e6df6de77765
+  - enabled: 1
     path: Assets/Scenes/SelecaoFase.unity
     guid: 1a05b5064c51d774bb2ee37ab01409ba
   - enabled: 1
+    path: Assets/Scenes/Placar.unity
+    guid: b3299ad9f5814f3c8d38f12ef6b32c38
+  - enabled: 1
     path: Assets/Scenes/Telephone.unity
     guid: f361fd822d2dc2543a1de0c714c02445
+  - enabled: 1
+    path: Assets/Scenes/Abracadabra.unity
+    guid: e89eb59b1a3ec184aa95bb9d221fa7a3
+  - enabled: 1
+    path: Assets/Scenes/PokerFace.unity
+    guid: ab1f497597838c14f98e98c9a19837c2
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

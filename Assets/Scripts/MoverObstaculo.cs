@@ -7,6 +7,7 @@ public class MoverObstaculo : MonoBehaviour
 
     void Update()
     {
+        // Só começa a andar depois do primeiro Espaço.
         if (!GagaVoo.jogoComecou)
             return;
 

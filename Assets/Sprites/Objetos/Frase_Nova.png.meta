@@ -1,0 +1,1770 @@
+fileFormatVersion: 2
+guid: 79bd761ee2b0b844faa263dd5c237de9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2823852822023895694
+    second: Frase_Nova_0
+  - first:
+      213: 543504489291805314
+    second: Frase_Nova_1
+  - first:
+      213: -7237019701422182611
+    second: Frase_Nova_2
+  - first:
+      213: 82642233140031065
+    second: Frase_Nova_3
+  - first:
+      213: 239377668205968966
+    second: Frase_Nova_4
+  - first:
+      213: -1774911613434452908
+    second: Frase_Nova_5
+  - first:
+      213: 4552465967577709975
+    second: Frase_Nova_6
+  - first:
+      213: -902558038715128337
+    second: Frase_Nova_7
+  - first:
+      213: -8091439364234272993
+    second: Frase_Nova_8
+  - first:
+      213: 2019046792059857589
+    second: Frase_Nova_9
+  - first:
+      213: 2161758627276874041
+    second: Frase_Nova_10
+  - first:
+      213: 4712186740359217917
+    second: Frase_Nova_11
+  - first:
+      213: 8345920477029279101
+    second: Frase_Nova_12
+  - first:
+      213: 8015440202354605924
+    second: Frase_Nova_13
+  - first:
+      213: -2425645345166944016
+    second: Frase_Nova_14
+  - first:
+      213: -6641423072294902398
+    second: Frase_Nova_15
+  - first:
+      213: 1875620275399483782
+    second: Frase_Nova_16
+  - first:
+      213: -7166048466465387141
+    second: Frase_Nova_17
+  - first:
+      213: 1027682649385816481
+    second: Frase_Nova_18
+  - first:
+      213: 5967810373856198016
+    second: Frase_Nova_19
+  - first:
+      213: 4615266481500776648
+    second: Frase_Nova_20
+  - first:
+      213: -6004606660567629374
+    second: Frase_Nova_21
+  - first:
+      213: 1650225808288033800
+    second: Frase_Nova_22
+  - first:
+      213: 9030433762491925006
+    second: Frase_Nova_23
+  - first:
+      213: -8562696792955936143
+    second: Frase_Nova_24
+  - first:
+      213: -1283347387847302763
+    second: Frase_Nova_25
+  - first:
+      213: 1245694258163127579
+    second: Frase_Nova_26
+  - first:
+      213: -6246336578820182527
+    second: Frase_Nova_27
+  - first:
+      213: 3034291342258469971
+    second: Frase_Nova_28
+  - first:
+      213: 6014054134923609975
+    second: Frase_Nova_29
+  - first:
+      213: 2373176487551475688
+    second: Frase_Nova_30
+  - first:
+      213: 3981369329920461908
+    second: Frase_Nova_31
+  - first:
+      213: 6339994605227789358
+    second: Frase_Nova_32
+  - first:
+      213: -696233253320294872
+    second: Frase_Nova_33
+  - first:
+      213: 3033647780470764822
+    second: Frase_Nova_34
+  - first:
+      213: 3344455947380880431
+    second: Frase_Nova_35
+  - first:
+      213: -1950174458695755945
+    second: Frase_Nova_36
+  - first:
+      213: -7553332613225325668
+    second: Frase_Nova_37
+  - first:
+      213: 9157798147972477499
+    second: Frase_Nova_38
+  - first:
+      213: -5387130301768675843
+    second: Frase_Nova_39
+  - first:
+      213: -4020209420075733301
+    second: Frase_Nova_40
+  - first:
+      213: -101302557188905631
+    second: Frase_Nova_41
+  - first:
+      213: -2412723261732234833
+    second: Frase_Nova_42
+  - first:
+      213: -8500896976092463565
+    second: Frase_Nova_43
+  - first:
+      213: 8756389665309046012
+    second: Frase_Nova_44
+  - first:
+      213: 4938289876139236820
+    second: Frase_Nova_45
+  - first:
+      213: -6454012725646965515
+    second: Frase_Nova_46
+  - first:
+      213: -360698998040641384
+    second: Frase_Nova_47
+  - first:
+      213: -2709228335215910352
+    second: Frase_Nova_48
+  - first:
+      213: 2245651097531723501
+    second: Frase_Nova_49
+  - first:
+      213: -3761101845646420719
+    second: Frase_Nova_50
+  - first:
+      213: 429048313569194285
+    second: Frase_Nova_51
+  - first:
+      213: -413199675796375540
+    second: Frase_Nova_52
+  - first:
+      213: -2960386029969321644
+    second: Frase_Nova_53
+  - first:
+      213: -7045331499132391380
+    second: Frase_Nova_54
+  - first:
+      213: 1306130268406672145
+    second: Frase_Nova_55
+  - first:
+      213: 3245940051321621021
+    second: Frase_Nova_56
+  - first:
+      213: -6164201494607236822
+    second: Frase_Nova_57
+  - first:
+      213: 4310325474923879192
+    second: Frase_Nova_58
+  - first:
+      213: -2609243103115727775
+    second: Frase_Nova_59
+  - first:
+      213: 7670238654355915202
+    second: Frase_Nova_60
+  - first:
+      213: -6079693511272121813
+    second: Frase_Nova_61
+  - first:
+      213: 1886246150274777488
+    second: Frase_Nova_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frase_Nova_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2153
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275084dd1d8afc8d0800000000000000
+      internalID: -2823852822023895694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_1
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 689
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2827112147aea8700800000000000000
+      internalID: 543504489291805314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_2
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 705
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f2a38cce0f09b90800000000000000
+      internalID: -7237019701422182611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_3
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 709
+        width: 48
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ea1c55caa952100800000000000000
+      internalID: 82642233140031065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_4
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 687
+        width: 49
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ef39098b0725300800000000000000
+      internalID: 239377668205968966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_5
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 705
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454268d9a4f3e57e0800000000000000
+      internalID: -1774911613434452908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_6
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 677
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d36817dab9d2f30800000000000000
+      internalID: 4552465967577709975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_7
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 707
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe52639ee387973f0800000000000000
+      internalID: -902558038715128337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_8
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 693
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f143db4ce65bf80800000000000000
+      internalID: -8091439364234272993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_9
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 697
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5baae992c58150c10800000000000000
+      internalID: 2019046792059857589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_10
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 689
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93169fc940c100e10800000000000000
+      internalID: 2161758627276874041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_11
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 695
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2ca66cfdc056140800000000000000
+      internalID: 4712186740359217917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_12
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d752dfc847aa2d370800000000000000
+      internalID: 8345920477029279101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_13
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 95
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f3bbb75609c3f60800000000000000
+      internalID: 8015440202354605924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_14
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 79
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f89e320960665ed0800000000000000
+      internalID: -2425645345166944016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_15
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 91
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28567cc47ece4d3a0800000000000000
+      internalID: -6641423072294902398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_16
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 98
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681e4b8f3ba870a10800000000000000
+      internalID: 1875620275399483782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_17
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 103
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d091913e41d8c90800000000000000
+      internalID: -7166048466465387141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_18
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 75
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1597abcef034e00800000000000000
+      internalID: 1027682649385816481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_19
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08df69c8aebe1d250800000000000000
+      internalID: 5967810373856198016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_20
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 73
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8ee958968bc0040800000000000000
+      internalID: 4615266481500776648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_21
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 63
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c10ce45e0a5baca0800000000000000
+      internalID: -6004606660567629374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_22
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ca03e11a7c6e610800000000000000
+      internalID: 1650225808288033800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_23
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 92
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02860569ab825d70800000000000000
+      internalID: 9030433762491925006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_24
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 79
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1722c7842a03b2980800000000000000
+      internalID: -8562696792955936143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_25
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 90
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591afe7a952a03ee0800000000000000
+      internalID: -1283347387847302763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_26
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 85
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b159e8ce358994110800000000000000
+      internalID: 1245694258163127579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_27
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 85
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ee4efd9fd8059a0800000000000000
+      internalID: -6246336578820182527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_28
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 90
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cfb5046e7fb1a20800000000000000
+      internalID: 3034291342258469971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_29
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 69
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77747143f56367350800000000000000
+      internalID: 6014054134923609975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_30
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 91
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef90d911773fe020800000000000000
+      internalID: 2373176487551475688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_31
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 79
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c4b85bf4aa04730800000000000000
+      internalID: 3981369329920461908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_32
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 69
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cce72b08f2cf750800000000000000
+      internalID: 6339994605227789358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_33
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e770f7b8b7656f0800000000000000
+      internalID: -696233253320294872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_34
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 73
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615bc98559ea91a20800000000000000
+      internalID: 3033647780470764822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_35
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 77
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f247496e6f4e96e20800000000000000
+      internalID: 3344455947380880431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_36
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 57
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757566b89a69fe4e0800000000000000
+      internalID: -1950174458695755945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_37
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 61
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bd45ee10c2d2790800000000000000
+      internalID: -7553332613225325668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_38
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3231ae35e8071f70800000000000000
+      internalID: 9157798147972477499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_39
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 63
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdc55468811d35b0800000000000000
+      internalID: -5387130301768675843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_40
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcee4b915d85538c0800000000000000
+      internalID: -4020209420075733301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_41
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 45
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165aae76cd9189ef0800000000000000
+      internalID: -101302557188905631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_42
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 47
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9d0230af8448ed0800000000000000
+      internalID: -2412723261732234833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_43
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 51
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ef0db6d3fb60a80800000000000000
+      internalID: -8500896976092463565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_44
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 61
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4b5abd102f48970800000000000000
+      internalID: 8756389665309046012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_45
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 53
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dddf296a74588440800000000000000
+      internalID: 4938289876139236820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_46
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 63
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f446ffee9dbe66a0800000000000000
+      internalID: -6454012725646965515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_47
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 39
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890c2fe1c2a8efaf0800000000000000
+      internalID: -360698998040641384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_48
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 29
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0326808ee23e66ad0800000000000000
+      internalID: -2709228335215910352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_49
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 35
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee28d576c72a2f10800000000000000
+      internalID: 2245651097531723501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_50
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 31
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115dd2e6cc1edcbc0800000000000000
+      internalID: -3761101845646420719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_51
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 36
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21b5c10b2944f500800000000000000
+      internalID: 429048313569194285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_52
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 31
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08b9d68515044af0800000000000000
+      internalID: -413199675796375540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_53
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 41
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45156ad27989ae6d0800000000000000
+      internalID: -2960386029969321644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_54
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 16
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20f75d4454f93e90800000000000000
+      internalID: -7045331499132391380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_55
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 21
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11be3c61f8e402210800000000000000
+      internalID: 1306130268406672145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_56
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 15
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a0d396745eb0d20800000000000000
+      internalID: 3245940051321621021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_57
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21f006666b547aa0800000000000000
+      internalID: -6164201494607236822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_58
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b972fae2a51db30800000000000000
+      internalID: 4310325474923879192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_59
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 21
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c262ad83b1acbd0800000000000000
+      internalID: -2609243103115727775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_60
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1ca5fda69227a60800000000000000
+      internalID: 7670238654355915202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_61
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 19
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ab06d86f690aba0800000000000000
+      internalID: -6079693511272121813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Nova_62
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091831241ea4d2a10800000000000000
+      internalID: 1886246150274777488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Frase_Nova_0: -2823852822023895694
+      Frase_Nova_1: 543504489291805314
+      Frase_Nova_10: 2161758627276874041
+      Frase_Nova_11: 4712186740359217917
+      Frase_Nova_12: 8345920477029279101
+      Frase_Nova_13: 8015440202354605924
+      Frase_Nova_14: -2425645345166944016
+      Frase_Nova_15: -6641423072294902398
+      Frase_Nova_16: 1875620275399483782
+      Frase_Nova_17: -7166048466465387141
+      Frase_Nova_18: 1027682649385816481
+      Frase_Nova_19: 5967810373856198016
+      Frase_Nova_2: -7237019701422182611
+      Frase_Nova_20: 4615266481500776648
+      Frase_Nova_21: -6004606660567629374
+      Frase_Nova_22: 1650225808288033800
+      Frase_Nova_23: 9030433762491925006
+      Frase_Nova_24: -8562696792955936143
+      Frase_Nova_25: -1283347387847302763
+      Frase_Nova_26: 1245694258163127579
+      Frase_Nova_27: -6246336578820182527
+      Frase_Nova_28: 3034291342258469971
+      Frase_Nova_29: 6014054134923609975
+      Frase_Nova_3: 82642233140031065
+      Frase_Nova_30: 2373176487551475688
+      Frase_Nova_31: 3981369329920461908
+      Frase_Nova_32: 6339994605227789358
+      Frase_Nova_33: -696233253320294872
+      Frase_Nova_34: 3033647780470764822
+      Frase_Nova_35: 3344455947380880431
+      Frase_Nova_36: -1950174458695755945
+      Frase_Nova_37: -7553332613225325668
+      Frase_Nova_38: 9157798147972477499
+      Frase_Nova_39: -5387130301768675843
+      Frase_Nova_4: 239377668205968966
+      Frase_Nova_40: -4020209420075733301
+      Frase_Nova_41: -101302557188905631
+      Frase_Nova_42: -2412723261732234833
+      Frase_Nova_43: -8500896976092463565
+      Frase_Nova_44: 8756389665309046012
+      Frase_Nova_45: 4938289876139236820
+      Frase_Nova_46: -6454012725646965515
+      Frase_Nova_47: -360698998040641384
+      Frase_Nova_48: -2709228335215910352
+      Frase_Nova_49: 2245651097531723501
+      Frase_Nova_5: -1774911613434452908
+      Frase_Nova_50: -3761101845646420719
+      Frase_Nova_51: 429048313569194285
+      Frase_Nova_52: -413199675796375540
+      Frase_Nova_53: -2960386029969321644
+      Frase_Nova_54: -7045331499132391380
+      Frase_Nova_55: 1306130268406672145
+      Frase_Nova_56: 3245940051321621021
+      Frase_Nova_57: -6164201494607236822
+      Frase_Nova_58: 4310325474923879192
+      Frase_Nova_59: -2609243103115727775
+      Frase_Nova_6: 4552465967577709975
+      Frase_Nova_60: 7670238654355915202
+      Frase_Nova_61: -6079693511272121813
+      Frase_Nova_62: 1886246150274777488
+      Frase_Nova_7: -902558038715128337
+      Frase_Nova_8: -8091439364234272993
+      Frase_Nova_9: 2019046792059857589
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -6,135 +6,99 @@ public class SpawnerObstaculos : MonoBehaviour
     [Header("Prefab")]
     [SerializeField] private GameObject obstaculoTelephone;
 
-    [Header("Espacamento")]
-    [SerializeField] private float distanciaEntreObstaculos = 3f;
+    [Header("Configuração de Espaçamento")]
+    [Tooltip("Distância horizontal entre cada pilar (Aumente se quiser mais espaço entre eles)")]
+    [SerializeField] private float distanciaEntreObstaculos = 5.0f;
 
-    [Header("Tempo entre os 3 obstáculos")]
-    [SerializeField] private float intervaloEntreObstaculos = 0.4f;
+    [Header("Ponto de Nascimento (Lado Direito)")]
+    [Tooltip("1.0 é a borda direita da tela. 1.25f faz nascer totalmente invisível fora da tela.")]
+    [SerializeField] private float viewportSpawnX = 1.25f;
 
-    [Header("Altura")]
-    [SerializeField] private float alturaMinima = -1.2f;
-    [SerializeField] private float alturaMaxima = 1.2f;
+    [Tooltip("Ponto onde fica o primeiro pilar ao iniciar (0.85f deixa 85% da tela livre para a Gaga)")]
+    [SerializeField] private float viewportInicioPilares = 1.25f;
 
-    [Header("Spawn continuo")]
-    [SerializeField] private float margemForaDaTela = 1.2f;
+    [Header("Altura RND")]
+    [SerializeField] private float alturaMinima = -1.25f;
+    [SerializeField] private float alturaMaxima = 1.25f;
 
     private Camera cam;
-    private float limiteDireito;
-    private float spawnBaseX;
-
     private Transform ultimoObstaculo;
-
-    // Impede que vários grupos sejam criados ao mesmo tempo
-    private bool gerandoGrupo = false;
 
     void Start()
     {
         cam = Camera.main;
 
-        float metadeLargura =
-            cam.orthographicSize * cam.aspect;
-
-        limiteDireito =
-            cam.transform.position.x + metadeLargura;
-
-        spawnBaseX =
-            limiteDireito + margemForaDaTela;
-
-        CriarGrupoInicial();
+        // Limpa a tela na frente da Gaga e coloca o primeiro pilar lá na borda direita
+        CriarPilaresIniciais();
     }
 
     void Update()
     {
-        // Antes do jogador apertar espaço,
-        // não cria novos obstáculos.
+        // Se o jogo não começou, não gera nem move nada
         if (!GagaVoo.jogoComecou)
             return;
 
-        if (ultimoObstaculo == null)
-            return;
+        float spawnX = ObterPosicaoXViewport(viewportSpawnX);
 
-        // Não inicia outro grupo enquanto
-        // os 3 atuais ainda estão sendo criados.
-        if (gerandoGrupo)
-            return;
-
-        float pontoNovoGrupo =
-            spawnBaseX - distanciaEntreObstaculos;
-
-        if (ultimoObstaculo.position.x <= pontoNovoGrupo)
+        // Quando o último pilar andou a distância configurada, gera o próximo fora da tela à direita
+        if (ultimoObstaculo == null || ultimoObstaculo.position.x <= spawnX - distanciaEntreObstaculos)
         {
-            StartCoroutine(CriarGrupoForaDaTela());
+            GameObject novo = CriarObstaculo(spawnX);
+            ultimoObstaculo = novo.transform;
         }
     }
 
-    void CriarGrupoInicial()
+    // =========================================================
+    // PILARES INICIAIS (SÓ NO CANTO DIREITO DA TELA)
+    // =========================================================
+
+    void CriarPilaresIniciais()
     {
-        // Os três primeiros já ficam posicionados
-        // na parte da frente da tela.
+        float inicioX = ObterPosicaoXViewport(viewportInicioPilares);
+        float spawnX = ObterPosicaoXViewport(viewportSpawnX);
 
-        float[] posicoesViewport =
+        // Cria o primeiro pilar no canto direito visível e outro já fora da tela
+        for (float x = inicioX; x <= spawnX + distanciaEntreObstaculos; x += distanciaEntreObstaculos)
         {
-            1.00f,
-            1.20f,
-            1.40f
-        };
-
-        for (int i = 0; i < 3; i++)
-        {
-            Vector3 mundo =
-                cam.ViewportToWorldPoint(
-                    new Vector3(
-                        posicoesViewport[i],
-                        0.5f,
-                        -cam.transform.position.z
-                    )
-                );
-
-            GameObject novo =
-                CriarObstaculo(mundo.x);
-
-            ultimoObstaculo =
-                novo.transform;
+            GameObject novo = CriarObstaculo(x);
+            ultimoObstaculo = novo.transform;
         }
     }
 
-    IEnumerator CriarGrupoForaDaTela()
+    // =========================================================
+    // CÁLCULO DE POSIÇÃO NA TELA
+    // =========================================================
+
+    float ObterPosicaoXViewport(float viewportX)
     {
-        gerandoGrupo = true;
-
-        for (int i = 0; i < 3; i++)
-        {
-            // Todos nascem no mesmo ponto da direita.
-            // Como os anteriores já estão se movendo,
-            // eles ficam naturalmente separados.
-            GameObject novo =
-                CriarObstaculo(spawnBaseX);
-
-            ultimoObstaculo =
-                novo.transform;
-
-            // Espera um pouco antes do próximo.
-            yield return new WaitForSeconds(
-                intervaloEntreObstaculos
-            );
-        }
-
-        gerandoGrupo = false;
+        float distanciaZ = Mathf.Abs(cam.transform.position.z);
+        Vector3 pontoTela = new Vector3(viewportX, 0.5f, distanciaZ);
+        return cam.ViewportToWorldPoint(pontoTela).x;
     }
+
+    // =========================================================
+    // CRIAÇÃO DO OBSTÁCULO
+    // =========================================================
 
     GameObject CriarObstaculo(float x)
     {
-        float y =
-            Random.Range(
-                alturaMinima,
-                alturaMaxima
-            );
+        float y = Random.Range(alturaMinima, alturaMaxima);
 
-        return Instantiate(
+        GameObject novo = Instantiate(
             obstaculoTelephone,
             new Vector3(x, y, 0f),
             Quaternion.identity
         );
+
+        // Desativa scripts antigos de movimento se existirem no prefab
+        MovimentoObstaculo0[] scriptsAntigos =
+            novo.GetComponentsInChildren<MovimentoObstaculo0>(true);
+
+        foreach (MovimentoObstaculo0 script in scriptsAntigos)
+        {
+            script.enabled = false;
+        }
+
+        return novo;
     }
 }

@@ -1,0 +1,1380 @@
+fileFormatVersion: 2
+guid: 794eca8ba8cfbb64a94a91f87a02d7ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5961776378657234422
+    second: Botao_Selecao_Jogar_0
+  - first:
+      213: -1879597337536398180
+    second: Botao_Selecao_Jogar_1
+  - first:
+      213: -5937306514585345113
+    second: Botao_Selecao_Jogar_2
+  - first:
+      213: -4112972810282874201
+    second: Botao_Selecao_Jogar_3
+  - first:
+      213: 2274500731457376639
+    second: Botao_Selecao_Jogar_4
+  - first:
+      213: -2598097080405460719
+    second: Botao_Selecao_Jogar_5
+  - first:
+      213: -2541275632587135074
+    second: Botao_Selecao_Jogar_6
+  - first:
+      213: -9188493790569214803
+    second: Botao_Selecao_Jogar_7
+  - first:
+      213: -6469695593325432204
+    second: Botao_Selecao_Jogar_8
+  - first:
+      213: -3592946531132730259
+    second: Botao_Selecao_Jogar_9
+  - first:
+      213: -8218283869673662054
+    second: Botao_Selecao_Jogar_10
+  - first:
+      213: -1488992727186089570
+    second: Botao_Selecao_Jogar_11
+  - first:
+      213: -1607428931981935750
+    second: Botao_Selecao_Jogar_12
+  - first:
+      213: 6128086577542152717
+    second: Botao_Selecao_Jogar_13
+  - first:
+      213: 6160416538233981756
+    second: Botao_Selecao_Jogar_14
+  - first:
+      213: 3355015124832348547
+    second: Botao_Selecao_Jogar_15
+  - first:
+      213: -5327397217184996178
+    second: Botao_Selecao_Jogar_16
+  - first:
+      213: -1685560182167192533
+    second: Botao_Selecao_Jogar_17
+  - first:
+      213: 5638489085296735568
+    second: Botao_Selecao_Jogar_18
+  - first:
+      213: 6295026684183441730
+    second: Botao_Selecao_Jogar_19
+  - first:
+      213: 1862527548232471763
+    second: Botao_Selecao_Jogar_20
+  - first:
+      213: 7035538151115795243
+    second: Botao_Selecao_Jogar_21
+  - first:
+      213: -4996004893821589547
+    second: Botao_Selecao_Jogar_22
+  - first:
+      213: -4941178108545303060
+    second: Botao_Selecao_Jogar_23
+  - first:
+      213: -5879466305120855201
+    second: Botao_Selecao_Jogar_24
+  - first:
+      213: -4708212868293771410
+    second: Botao_Selecao_Jogar_25
+  - first:
+      213: -5491898710189160431
+    second: Botao_Selecao_Jogar_26
+  - first:
+      213: -7457855210565231025
+    second: Botao_Selecao_Jogar_27
+  - first:
+      213: 3375185732507186356
+    second: Botao_Selecao_Jogar_28
+  - first:
+      213: -7169953548024672377
+    second: Botao_Selecao_Jogar_29
+  - first:
+      213: -8699362465233434404
+    second: Botao_Selecao_Jogar_30
+  - first:
+      213: -3809211000549853973
+    second: Botao_Selecao_Jogar_31
+  - first:
+      213: -3007884220406464583
+    second: Botao_Selecao_Jogar_32
+  - first:
+      213: -3786852992759548197
+    second: Botao_Selecao_Jogar_33
+  - first:
+      213: 1632741795265790290
+    second: Botao_Selecao_Jogar_34
+  - first:
+      213: -5995157413483461380
+    second: Botao_Selecao_Jogar_35
+  - first:
+      213: 646929822987096037
+    second: Botao_Selecao_Jogar_36
+  - first:
+      213: -6614640452747081337
+    second: Botao_Selecao_Jogar_37
+  - first:
+      213: -1937665554537193562
+    second: Botao_Selecao_Jogar_38
+  - first:
+      213: 3983134177153061314
+    second: Botao_Selecao_Jogar_39
+  - first:
+      213: 2789388660854935054
+    second: Botao_Selecao_Jogar_40
+  - first:
+      213: 7713545247247054981
+    second: Botao_Selecao_Jogar_41
+  - first:
+      213: 2931243421030115082
+    second: Botao_Selecao_Jogar_42
+  - first:
+      213: 1633237032863324397
+    second: Botao_Selecao_Jogar_43
+  - first:
+      213: -3683795915096162123
+    second: Botao_Selecao_Jogar_44
+  - first:
+      213: -749557766520539667
+    second: Botao_Selecao_Jogar_45
+  - first:
+      213: -4849635777810950780
+    second: Botao_Selecao_Jogar_46
+  - first:
+      213: 131757414148302773
+    second: Botao_Selecao_Jogar_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 715
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fddd20970c7cb250800000000000000
+      internalID: 5961776378657234422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_1
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 695
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c7f571e245ae5e0800000000000000
+      internalID: -1879597337536398180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_2
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 614
+        width: 1077
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a32783ae237a9da0800000000000000
+      internalID: -5937306514585345113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_3
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 715
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aacf304509cbe6c0800000000000000
+      internalID: -4112972810282874201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_4
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 681
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7112eb4d56a09f10800000000000000
+      internalID: 2274500731457376639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2155
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119f37e7874b1fbd0800000000000000
+      internalID: -2598097080405460719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_6
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 691
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97a943c6439bbcd0800000000000000
+      internalID: -2541275632587135074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_7
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 667
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac4d388499eb7080800000000000000
+      internalID: -9188493790569214803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_8
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 659
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4727de2c2260736a0800000000000000
+      internalID: -6469695593325432204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_9
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 665
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d649cda8a2a432ec0800000000000000
+      internalID: -3592946531132730259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_10
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 659
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9957c4ec5ac2fd80800000000000000
+      internalID: -8218283869673662054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_11
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 661
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99deeee009065be0800000000000000
+      internalID: -1488992727186089570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_12
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 625
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bf78327e341b9e0800000000000000
+      internalID: -1607428931981935750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_13
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 640
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d024d3736465b0550800000000000000
+      internalID: 6128086577542152717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_14
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 634
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bc0e5c3323e7550800000000000000
+      internalID: 6160416538233981756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_15
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 628
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389e1bbfa786f8e20800000000000000
+      internalID: 3355015124832348547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_16
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 628
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4a84ce4784116b0800000000000000
+      internalID: -5327397217184996178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_17
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 57
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cb16ed1ffab98e0800000000000000
+      internalID: -1685560182167192533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_18
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0557707f2ffef3e40800000000000000
+      internalID: 5638489085296735568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_19
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 69
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241fb52ba6d6c5750800000000000000
+      internalID: 6295026684183441730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_20
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 68
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d496c0efe609d910800000000000000
+      internalID: 1862527548232471763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_21
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 31
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b27fc2ca043a160800000000000000
+      internalID: 7035538151115795243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_22
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 53
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7a6afd400aaaab0800000000000000
+      internalID: -4996004893821589547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_23
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 49
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced783490b86d6bb0800000000000000
+      internalID: -4941178108545303060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_24
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 61
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b9466db80f76ea0800000000000000
+      internalID: -5879466305120855201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_25
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 31
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f3d6a675119aeb0800000000000000
+      internalID: -4708212868293771410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_26
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 59
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118cfbc683bd8c3b0800000000000000
+      internalID: -5491898710189160431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_27
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 25
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e96fb0330608890800000000000000
+      internalID: -7457855210565231025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_28
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 23
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4be0d8a8117de20800000000000000
+      internalID: 3375185732507186356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_29
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 37
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f00f17c353f7c90800000000000000
+      internalID: -7169953548024672377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_30
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 37
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd80567dde7a54780800000000000000
+      internalID: -8699362465233434404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_31
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 33
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be437bde6c6f22bc0800000000000000
+      internalID: -3809211000549853973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_32
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 49
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf7b2dec39d146d0800000000000000
+      internalID: -3007884220406464583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_33
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 37
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd631f54445627bc0800000000000000
+      internalID: -3786852992759548197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_34
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 33
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25140cc130aa8a610800000000000000
+      internalID: 1632741795265790290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_35
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 37
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4c4cc981ceccca0800000000000000
+      internalID: -5995157413483461380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_36
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 39
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef80c51f3b5af800800000000000000
+      internalID: 646929822987096037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_37
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 31
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789c419dd831434a0800000000000000
+      internalID: -6614640452747081337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_38
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 14
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afdc40c1770c15e0800000000000000
+      internalID: -1937665554537193562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_39
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 27
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c11de93e6fe64730800000000000000
+      internalID: 3983134177153061314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_40
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 25
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ec2ce4536e5b620800000000000000
+      internalID: 2789388660854935054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_41
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 13
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5883015c8840c0b60800000000000000
+      internalID: 7713545247247054981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_42
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 15
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0763bc6c5edda820800000000000000
+      internalID: 2931243421030115082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_43
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8d4d99d6c6aa610800000000000000
+      internalID: 1633237032863324397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_44
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 13
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b088aff12780ecc0800000000000000
+      internalID: -3683795915096162123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_45
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de578e3ce290995f0800000000000000
+      internalID: -749557766520539667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_46
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 11
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4859d8d54f1a2bcb0800000000000000
+      internalID: -4849635777810950780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botao_Selecao_Jogar_47
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 9
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b765da8ba814d100800000000000000
+      internalID: 131757414148302773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Botao_Selecao_Jogar_0: 5961776378657234422
+      Botao_Selecao_Jogar_1: -1879597337536398180
+      Botao_Selecao_Jogar_10: -8218283869673662054
+      Botao_Selecao_Jogar_11: -1488992727186089570
+      Botao_Selecao_Jogar_12: -1607428931981935750
+      Botao_Selecao_Jogar_13: 6128086577542152717
+      Botao_Selecao_Jogar_14: 6160416538233981756
+      Botao_Selecao_Jogar_15: 3355015124832348547
+      Botao_Selecao_Jogar_16: -5327397217184996178
+      Botao_Selecao_Jogar_17: -1685560182167192533
+      Botao_Selecao_Jogar_18: 5638489085296735568
+      Botao_Selecao_Jogar_19: 6295026684183441730
+      Botao_Selecao_Jogar_2: -5937306514585345113
+      Botao_Selecao_Jogar_20: 1862527548232471763
+      Botao_Selecao_Jogar_21: 7035538151115795243
+      Botao_Selecao_Jogar_22: -4996004893821589547
+      Botao_Selecao_Jogar_23: -4941178108545303060
+      Botao_Selecao_Jogar_24: -5879466305120855201
+      Botao_Selecao_Jogar_25: -4708212868293771410
+      Botao_Selecao_Jogar_26: -5491898710189160431
+      Botao_Selecao_Jogar_27: -7457855210565231025
+      Botao_Selecao_Jogar_28: 3375185732507186356
+      Botao_Selecao_Jogar_29: -7169953548024672377
+      Botao_Selecao_Jogar_3: -4112972810282874201
+      Botao_Selecao_Jogar_30: -8699362465233434404
+      Botao_Selecao_Jogar_31: -3809211000549853973
+      Botao_Selecao_Jogar_32: -3007884220406464583
+      Botao_Selecao_Jogar_33: -3786852992759548197
+      Botao_Selecao_Jogar_34: 1632741795265790290
+      Botao_Selecao_Jogar_35: -5995157413483461380
+      Botao_Selecao_Jogar_36: 646929822987096037
+      Botao_Selecao_Jogar_37: -6614640452747081337
+      Botao_Selecao_Jogar_38: -1937665554537193562
+      Botao_Selecao_Jogar_39: 3983134177153061314
+      Botao_Selecao_Jogar_4: 2274500731457376639
+      Botao_Selecao_Jogar_40: 2789388660854935054
+      Botao_Selecao_Jogar_41: 7713545247247054981
+      Botao_Selecao_Jogar_42: 2931243421030115082
+      Botao_Selecao_Jogar_43: 1633237032863324397
+      Botao_Selecao_Jogar_44: -3683795915096162123
+      Botao_Selecao_Jogar_45: -749557766520539667
+      Botao_Selecao_Jogar_46: -4849635777810950780
+      Botao_Selecao_Jogar_47: 131757414148302773
+      Botao_Selecao_Jogar_5: -2598097080405460719
+      Botao_Selecao_Jogar_6: -2541275632587135074
+      Botao_Selecao_Jogar_7: -9188493790569214803
+      Botao_Selecao_Jogar_8: -6469695593325432204
+      Botao_Selecao_Jogar_9: -3592946531132730259
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,574 @@
+fileFormatVersion: 2
+guid: 75e203de87e63a144bee770b615efbe4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6874747407419706830
+    second: Frase_Selecao_0
+  - first:
+      213: -6709745624210589262
+    second: Frase_Selecao_1
+  - first:
+      213: -3227697125161550441
+    second: Frase_Selecao_2
+  - first:
+      213: 4348322415907379397
+    second: Frase_Selecao_3
+  - first:
+      213: -178576479662227679
+    second: Frase_Selecao_4
+  - first:
+      213: 1323735898624269682
+    second: Frase_Selecao_5
+  - first:
+      213: -7993039654894115390
+    second: Frase_Selecao_6
+  - first:
+      213: 6105411648798593132
+    second: Frase_Selecao_7
+  - first:
+      213: -6410003503345740719
+    second: Frase_Selecao_8
+  - first:
+      213: 307362633372491173
+    second: Frase_Selecao_9
+  - first:
+      213: -6473821757057395696
+    second: Frase_Selecao_10
+  - first:
+      213: 7935264856240742458
+    second: Frase_Selecao_11
+  - first:
+      213: -3491456662370840753
+    second: Frase_Selecao_12
+  - first:
+      213: 6803707903187666196
+    second: Frase_Selecao_13
+  - first:
+      213: -2436592212694801664
+    second: Frase_Selecao_14
+  - first:
+      213: -3997740550481469763
+    second: Frase_Selecao_15
+  - first:
+      213: 6028018608971115054
+    second: Frase_Selecao_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frase_Selecao_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 66
+        width: 964
+        height: 827
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd0ac3d752086f50800000000000000
+      internalID: 6874747407419706830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_1
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 721
+        width: 102
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b932bf87e132e2a0800000000000000
+      internalID: -6709745624210589262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_2
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 568
+        width: 490
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d3234d09ae433d0800000000000000
+      internalID: -3227697125161550441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_3
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 652
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c81709e238585c30800000000000000
+      internalID: 4348322415907379397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_4
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 650
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f3e7c43a1958df0800000000000000
+      internalID: -178576479662227679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_5
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 407
+        width: 154
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d9eed49cade5210800000000000000
+      internalID: 1323735898624269682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_6
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 372
+        width: 524
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5ec6668c4031190800000000000000
+      internalID: -7993039654894115390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_7
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 325
+        width: 211
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c601c26fb87cab450800000000000000
+      internalID: 6105411648798593132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_8
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 330
+        width: 112
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154511e76c71b07a0800000000000000
+      internalID: -6410003503345740719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_9
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 325
+        width: 205
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad5563cfa8f34400800000000000000
+      internalID: 307362633372491173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_10
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 179
+        width: 205
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0141667696d5826a0800000000000000
+      internalID: -6473821757057395696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_11
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 325
+        width: 235
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30eeda0859bf1e60800000000000000
+      internalID: 7935264856240742458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_12
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 164
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f07b20aaadb8fc0800000000000000
+      internalID: -3491456662370840753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_13
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 98
+        width: 182
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415c4055a40ab6e50800000000000000
+      internalID: 6803707903187666196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_14
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 180
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003e7dbca4c7f2ed0800000000000000
+      internalID: -2436592212694801664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_15
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 178
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe9068762c2588c0800000000000000
+      internalID: -3997740550481469763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frase_Selecao_16
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 182
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2aea2facf2d7a350800000000000000
+      internalID: 6028018608971115054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Frase_Selecao_0: 6874747407419706830
+      Frase_Selecao_1: -6709745624210589262
+      Frase_Selecao_10: -6473821757057395696
+      Frase_Selecao_11: 7935264856240742458
+      Frase_Selecao_12: -3491456662370840753
+      Frase_Selecao_13: 6803707903187666196
+      Frase_Selecao_14: -2436592212694801664
+      Frase_Selecao_15: -3997740550481469763
+      Frase_Selecao_16: 6028018608971115054
+      Frase_Selecao_2: -3227697125161550441
+      Frase_Selecao_3: 4348322415907379397
+      Frase_Selecao_4: -178576479662227679
+      Frase_Selecao_5: 1323735898624269682
+      Frase_Selecao_6: -7993039654894115390
+      Frase_Selecao_7: 6105411648798593132
+      Frase_Selecao_8: -6410003503345740719
+      Frase_Selecao_9: 307362633372491173
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

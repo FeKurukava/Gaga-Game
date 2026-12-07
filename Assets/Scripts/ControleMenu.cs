@@ -5,6 +5,6 @@ public class ControleMenu : MonoBehaviour
 {
     public void IniciarJogo()
     {
-        SceneManager.LoadScene("SelecaoFase");
+        SceneManager.LoadScene("Apelido");
     }
 }

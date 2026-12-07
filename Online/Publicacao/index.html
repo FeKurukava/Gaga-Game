@@ -1,0 +1,1243 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Gaga’s Runway Flight</title>
+
+  <style>
+    :root {
+      --fundo: #12030e;
+      --fundo-secundario: #1d0616;
+
+      --vinho: #3a0828;
+      --vinho-claro: #610d3c;
+      --vinho-card: #721343;
+
+      --rosa: #ff2784;
+      --rosa-claro: #ff6bad;
+      --rosa-suave: #c93c78;
+
+      --dourado: #ffd27f;
+      --dourado-escuro: #c28a4c;
+
+      --marfim: #fff0d6;
+      --texto-secundario: #e5c7b3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 50% -20%, rgba(255, 35, 132, .12), transparent 38%),
+        linear-gradient(180deg, #160411 0%, #0d0209 100%);
+
+      color: var(--marfim);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    /* =====================================================
+       ESTRUTURA
+       ===================================================== */
+
+    main {
+      width: min(1500px, 100%);
+      margin: 0 auto;
+      padding: clamp(24px, 3vw, 48px);
+    }
+
+    .titulo-pagina {
+      position: relative;
+      margin: 0 0 30px;
+      padding-bottom: 17px;
+
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+
+      line-height: .95;
+      color: #ffe5ad;
+
+      text-shadow:
+        0 2px 0 rgba(120, 38, 64, .55),
+        0 0 20px rgba(255, 60, 140, .12);
+    }
+
+    .titulo-pagina::after {
+      content: "";
+      position: absolute;
+
+      left: 4px;
+      bottom: 0;
+
+      width: min(840px, 72%);
+      height: 2px;
+
+      background:
+        linear-gradient(
+          90deg,
+          transparent,
+          var(--rosa),
+          var(--dourado),
+          var(--rosa),
+          transparent
+        );
+
+      box-shadow: 0 0 10px rgba(255, 39, 132, .55);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 350px;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    /* =====================================================
+       ÁREA DO JOGO
+       ===================================================== */
+
+    .area-jogo {
+      position: relative;
+      overflow: hidden;
+
+      padding: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(64, 7, 40, .98),
+          rgba(32, 4, 23, .98)
+        );
+
+      border: 2px solid var(--rosa-claro);
+      border-radius: 24px;
+
+      box-shadow:
+        0 0 0 3px rgba(255, 202, 119, .85),
+        0 0 22px rgba(255, 35, 132, .24),
+        inset 0 0 36px rgba(255, 35, 132, .08);
+    }
+
+    .area-jogo::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+
+      border: 1px solid rgba(255, 210, 127, .42);
+      border-radius: 17px;
+
+      pointer-events: none;
+    }
+
+    .area-jogo::after {
+      content: "";
+
+      position: absolute;
+      top: 0;
+      left: 10%;
+      right: 10%;
+
+      height: 3px;
+
+      background:
+        linear-gradient(
+          90deg,
+          transparent,
+          var(--rosa),
+          #fff0bd,
+          var(--rosa),
+          transparent
+        );
+
+      box-shadow:
+        0 0 14px var(--rosa);
+    }
+
+    #resultado {
+      position: relative;
+      z-index: 1;
+
+      min-height: 28px;
+      margin: 4px 4px 20px;
+
+      color: var(--dourado);
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .jogo-frame {
+      position: relative;
+      z-index: 1;
+
+      overflow: hidden;
+
+      border: 1px solid rgba(255, 61, 145, .55);
+      border-radius: 14px;
+
+      background: #0b0208;
+
+      box-shadow:
+        0 0 16px rgba(255, 31, 125, .15),
+        inset 0 0 16px rgba(0, 0, 0, .5);
+    }
+
+    iframe {
+      display: block;
+
+      width: 100%;
+      aspect-ratio: 16 / 10;
+
+      border: 0;
+
+      background: #100610;
+    }
+
+    /* =====================================================
+       PLACAR LATERAL
+       ===================================================== */
+
+    .placar {
+      position: relative;
+      overflow: hidden;
+
+      min-height: 100%;
+
+      padding: 27px 22px 32px;
+
+      background:
+        radial-gradient(
+          circle at 50% 5%,
+          rgba(205, 34, 111, .22),
+          transparent 30%
+        ),
+        linear-gradient(
+          180deg,
+          #510832 0%,
+          #30051f 38%,
+          #19030f 100%
+        );
+
+      border: 2px solid var(--rosa-claro);
+      border-radius: 24px;
+
+      box-shadow:
+        0 0 0 3px rgba(255, 207, 121, .84),
+        0 0 22px rgba(255, 32, 132, .26),
+        inset 0 0 36px rgba(255, 34, 131, .09);
+    }
+
+    .placar::before {
+      content: "";
+
+      position: absolute;
+      inset: 8px;
+
+      border: 1px solid rgba(255, 210, 127, .45);
+      border-radius: 17px;
+
+      pointer-events: none;
+    }
+
+    .placar::after {
+      content: "";
+
+      position: absolute;
+      left: 12%;
+      right: 12%;
+      bottom: 20px;
+
+      height: 1px;
+
+      background:
+        linear-gradient(
+          90deg,
+          transparent,
+          var(--dourado),
+          transparent
+        );
+
+      box-shadow: 0 0 7px rgba(255, 204, 112, .55);
+
+      pointer-events: none;
+    }
+
+    /* =====================================================
+       TOPO DO PLACAR
+       ===================================================== */
+
+    .placar-topo {
+      position: relative;
+      z-index: 1;
+
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+
+      text-align: center;
+    }
+
+    .placar-topo::after {
+      content: "";
+
+      position: absolute;
+      bottom: 0;
+      left: 15%;
+      right: 15%;
+
+      height: 1px;
+
+      background:
+        linear-gradient(
+          90deg,
+          transparent,
+          var(--dourado),
+          transparent
+        );
+    }
+
+    .coroa {
+      height: 34px;
+
+      color: var(--dourado);
+      font-family: Georgia, serif;
+      font-size: 2.2rem;
+      line-height: 1;
+
+      text-shadow:
+        0 0 12px rgba(255, 41, 129, .9);
+    }
+
+    .placar h2 {
+      margin: 3px 0 3px;
+
+      color: #ffe4a7;
+
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 2.6rem;
+
+      line-height: 1;
+
+      text-shadow:
+        0 2px 0 rgba(116, 25, 63, .7),
+        0 0 10px rgba(255, 64, 145, .2);
+    }
+
+    .placar-subtitulo {
+      display: block;
+
+      margin-top: 8px;
+
+      color: var(--dourado-escuro);
+
+      font-size: .72rem;
+      font-weight: 700;
+
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    /* =====================================================
+       SELETOR DE FASE
+       ===================================================== */
+
+    .seletor-musica {
+      position: relative;
+      z-index: 1;
+
+      display: grid;
+      gap: 9px;
+
+      margin-bottom: 22px;
+
+      color: var(--marfim);
+      font-size: .98rem;
+      font-weight: 700;
+    }
+
+    .seletor-musica span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icone-musica {
+      color: var(--rosa-claro);
+      font-size: 1.15rem;
+    }
+
+    select {
+      width: 100%;
+
+      padding: 13px 15px;
+
+      color: var(--marfim);
+
+      font: inherit;
+      font-size: 1rem;
+
+      background:
+        linear-gradient(
+          180deg,
+          #721443,
+          #520a34
+        );
+
+      border: 1px solid var(--rosa-claro);
+      border-radius: 12px;
+
+      outline: none;
+
+      box-shadow:
+        0 0 10px rgba(255, 43, 132, .2),
+        inset 0 1px rgba(255, 255, 255, .06);
+
+      cursor: pointer;
+
+      transition:
+        border-color .18s ease,
+        box-shadow .18s ease;
+    }
+
+    select:hover,
+    select:focus {
+      border-color: #ffd07b;
+
+      box-shadow:
+        0 0 13px rgba(255, 52, 142, .4),
+        0 0 0 1px rgba(255, 209, 122, .35);
+    }
+
+    /* =====================================================
+       STATUS
+       ===================================================== */
+
+    #estado {
+      position: relative;
+      z-index: 1;
+
+      min-height: 24px;
+      margin: 0 0 12px;
+
+      color: var(--texto-secundario);
+      font-size: .88rem;
+
+      text-align: center;
+    }
+
+    /* =====================================================
+       RANKING
+       ===================================================== */
+
+    #ranking {
+      position: relative;
+      z-index: 1;
+
+      list-style: none;
+
+      margin: 0;
+      padding: 0;
+
+      counter-reset: ranking;
+    }
+
+    #ranking li {
+      counter-increment: ranking;
+
+      display: flex;
+      align-items: center;
+
+      min-height: 55px;
+
+      margin-bottom: 11px;
+      padding: 10px 13px;
+
+      color: var(--marfim);
+
+      background:
+        linear-gradient(
+          90deg,
+          rgba(113, 15, 65, .96),
+          rgba(58, 6, 37, .96)
+        );
+
+      border: 1px solid rgba(255, 76, 151, .58);
+      border-radius: 12px;
+
+      box-shadow:
+        0 2px 8px rgba(0, 0, 0, .25),
+        inset 0 0 10px rgba(255, 30, 125, .07);
+
+      transition:
+        transform .15s ease,
+        border-color .15s ease,
+        box-shadow .15s ease;
+    }
+
+    #ranking li:hover {
+      transform: translateX(2px);
+
+      border-color: rgba(255, 118, 177, .9);
+
+      box-shadow:
+        0 0 12px rgba(255, 32, 132, .15);
+    }
+
+    #ranking li::before {
+      content: counter(ranking) "º";
+
+      display: grid;
+      place-items: center;
+
+      flex: 0 0 40px;
+
+      min-width: 40px;
+      height: 34px;
+
+      margin-right: 9px;
+
+      color: var(--marfim);
+      font-weight: 800;
+
+      border-right: 1px solid rgba(255, 221, 175, .2);
+    }
+
+    #ranking li span {
+      float: none;
+
+      margin-left: auto;
+      padding-left: 10px;
+
+      color: #ffe2b0;
+
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+
+      white-space: nowrap;
+    }
+
+    /* Primeiro lugar */
+
+    #ranking li:first-child {
+      color: #fff4db;
+
+      background:
+        linear-gradient(
+          90deg,
+          #8b1c50,
+          #4c082e
+        );
+
+      border-color: rgba(255, 211, 121, .92);
+
+      box-shadow:
+        0 0 13px rgba(255, 198, 94, .18),
+        inset 0 0 11px rgba(255, 200, 100, .07);
+    }
+
+    #ranking li:first-child::before {
+      content: "♛ 1º";
+
+      flex-basis: 58px;
+
+      min-width: 58px;
+
+      color: var(--dourado);
+
+      text-shadow:
+        0 0 8px rgba(255, 199, 91, .45);
+    }
+
+    /* Segundo lugar */
+
+    #ranking li:nth-child(2)::before {
+      color: #f0e4db;
+    }
+
+    /* Terceiro lugar */
+
+    #ranking li:nth-child(3)::before {
+      color: #e6a986;
+    }
+
+    /* =====================================================
+       RESPONSIVIDADE
+       ===================================================== */
+
+    @media (max-width: 1050px) {
+
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .placar {
+        min-height: auto;
+      }
+
+      #ranking {
+        display: grid;
+        grid-template-columns:
+          repeat(auto-fit, minmax(260px, 1fr));
+
+        gap: 10px;
+      }
+
+      #ranking li {
+        margin-bottom: 0;
+      }
+    }
+
+    @media (max-width: 650px) {
+
+      main {
+        padding: 16px;
+      }
+
+      .titulo-pagina {
+        font-size: 2.4rem;
+      }
+
+      .area-jogo,
+      .placar {
+        padding: 16px;
+      }
+
+      #ranking {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <main>
+
+    <h1 class="titulo-pagina">
+      Gaga’s Runway Flight
+    </h1>
+
+
+    <div class="layout">
+
+      <!-- =================================================
+           JOGO
+           ================================================= -->
+
+      <section class="area-jogo">
+
+        <p id="resultado" role="status">
+          Escolha seu apelido dentro do jogo.
+        </p>
+
+
+        <div class="jogo-frame">
+
+          <iframe
+            id="jogo"
+            title="Gaga’s Runway Flight"
+            allow="fullscreen"
+            src="Game/index.html">
+          </iframe>
+
+        </div>
+
+      </section>
+
+
+      <!-- =================================================
+           PLACAR
+           ================================================= -->
+
+      <aside class="placar">
+
+        <div class="placar-topo">
+
+          <div class="coroa">
+            ♛
+          </div>
+
+          <h2>
+            Placar
+          </h2>
+
+          <span class="placar-subtitulo">
+            Melhores tempos
+          </span>
+
+        </div>
+
+
+        <label class="seletor-musica">
+
+          <span>
+            <span class="icone-musica">♪</span>
+            Música
+          </span>
+
+          <select id="fase">
+
+            <option>
+              Telephone
+            </option>
+
+            <option>
+              Abracadabra
+            </option>
+
+            <option value="PokerFace">
+              Poker Face
+            </option>
+
+          </select>
+
+        </label>
+
+
+        <p
+          id="estado"
+          role="status">
+        </p>
+
+
+        <ol id="ranking"></ol>
+
+      </aside>
+
+    </div>
+
+  </main>
+
+
+  <script>
+
+    /* =====================================================
+       ELEMENTOS
+       ===================================================== */
+
+    const $ = id =>
+      document.getElementById(id);
+
+
+    const jogo =
+      $("jogo");
+
+    const fase =
+      $("fase");
+
+    const resultado =
+      $("resultado");
+
+
+    /* =====================================================
+       API
+       ===================================================== */
+
+    const API_PLACAR =
+      "https://gagas-runway-flight-api.maria-kurukava.workers.dev/api/placar";
+
+
+    /* =====================================================
+       IDENTIFICAÇÃO DO JOGADOR
+       ===================================================== */
+
+    let jogador =
+      localStorage.getItem("runway-id");
+
+
+    if (!jogador) {
+
+      jogador =
+        [...crypto.getRandomValues(
+          new Uint8Array(16)
+        )]
+          .map(
+            b =>
+              b
+                .toString(16)
+                .padStart(2, "0")
+          )
+          .join("");
+
+
+      localStorage.setItem(
+        "runway-id",
+        jogador
+      );
+    }
+
+
+    /* =====================================================
+       FORMATAÇÃO DO TEMPO
+       ===================================================== */
+
+    const formatar = ms => {
+
+      const pad =
+        (n, largura = 2) =>
+          String(n)
+            .padStart(
+              largura,
+              "0"
+            );
+
+
+      return (
+        pad(
+          Math.floor(ms / 60000)
+        )
+        +
+        ":"
+        +
+        pad(
+          Math.floor(ms / 1000) % 60
+        )
+        +
+        "."
+        +
+        pad(
+          ms % 1000,
+          3
+        )
+      );
+    };
+
+
+    /* =====================================================
+       CARREGAR PLACAR
+       ===================================================== */
+
+    async function carregar() {
+
+      const atual =
+        fase.value;
+
+
+      try {
+
+        const resposta =
+          await fetch(
+            API_PLACAR
+            +
+            "?fase="
+            +
+            encodeURIComponent(atual)
+          );
+
+
+        if (!resposta.ok)
+          throw new Error();
+
+
+        const linhas =
+          await resposta.json();
+
+
+        if (atual !== fase.value)
+          return;
+
+
+        $("ranking")
+          .replaceChildren(
+
+            ...linhas.map(
+              ({
+                nome,
+                tempo
+              }) => {
+
+                const li =
+                  document.createElement("li");
+
+
+                const nomeJogador =
+                  document.createElement("strong");
+
+
+                const duracao =
+                  document.createElement("span");
+
+
+                nomeJogador.textContent =
+                  nome;
+
+
+                duracao.textContent =
+                  formatar(tempo);
+
+
+                li.append(
+                  nomeJogador,
+                  duracao
+                );
+
+
+                return li;
+              }
+            )
+          );
+
+
+        $("estado").textContent =
+          linhas.length
+            ? ""
+            : "Ainda sem recordes nesta música.";
+
+      }
+
+      catch {
+
+        $("estado").textContent =
+          "Placar indisponível no momento.";
+      }
+    }
+
+
+    /* =====================================================
+       FILA DE RESULTADOS
+       ===================================================== */
+
+    const fila =
+      "runway-fila";
+
+
+    let enviando =
+      false;
+
+
+    async function enviarResultados() {
+
+      if (enviando)
+        return;
+
+
+      enviando =
+        true;
+
+
+      try {
+
+        while (true) {
+
+          const pendentes =
+            JSON.parse(
+              localStorage.getItem(fila)
+              ??
+              "[]"
+            );
+
+
+          const tentativa =
+            pendentes[0];
+
+
+          if (!tentativa)
+            break;
+
+
+          const resposta =
+            await fetch(
+              API_PLACAR,
+              {
+                method: "POST",
+
+                headers: {
+                  "Content-Type":
+                    "application/json"
+                },
+
+                body:
+                  JSON.stringify(
+                    tentativa
+                  )
+              }
+            );
+
+
+          if (!resposta.ok)
+            throw new Error();
+
+
+          const {
+            melhor,
+            alterado
+          } =
+            await resposta.json();
+
+
+          const filaAtual =
+            JSON.parse(
+              localStorage.getItem(fila)
+              ??
+              "[]"
+            );
+
+
+          localStorage.setItem(
+
+            fila,
+
+            JSON.stringify(
+              filaAtual.filter(
+                item =>
+                  item.id !== tentativa.id
+              )
+            )
+          );
+
+
+          resultado.textContent =
+            "Tentativa "
+            +
+            formatar(
+              tentativa.tempo
+            )
+            +
+            " · "
+            +
+            (
+              alterado
+                ? "Novo recorde pessoal "
+                : "Recorde pessoal "
+            )
+            +
+            formatar(melhor);
+
+
+          await carregar();
+        }
+      }
+
+      catch {
+
+        resultado.textContent =
+          "Resultado salvo neste navegador. O envio será tentado novamente.";
+      }
+
+      finally {
+
+        enviando =
+          false;
+      }
+    }
+
+
+    /* =====================================================
+       AJUSTES VISUAIS DO UNITY
+       ===================================================== */
+
+    jogo.addEventListener(
+      "load",
+      () => {
+
+        const pagina =
+          jogo.contentDocument;
+
+
+        if (
+          !pagina
+          ?.getElementById(
+            "unity-canvas"
+          )
+        )
+          return;
+
+
+        const estilo =
+          pagina.createElement(
+            "style"
+          );
+
+
+        estilo.textContent = `
+
+          html,
+          body {
+            margin: 0 !important;
+            padding: 0 !important;
+
+            background: #100610 !important;
+
+            overflow: hidden !important;
+          }
+
+          #unity-container.unity-desktop {
+            width: 100% !important;
+            margin: 0 !important;
+          }
+
+          #unity-fullscreen-container {
+            width: 100% !important;
+
+            aspect-ratio: 8 / 5;
+
+            height: auto !important;
+          }
+
+          #unity-canvas {
+            width: 100% !important;
+            height: 100% !important;
+
+            display: block !important;
+          }
+
+          #unity-footer {
+            display: none !important;
+          }
+        `;
+
+
+        pagina.head
+          .append(estilo);
+      }
+    );
+
+
+    /* =====================================================
+       RECEBER RESULTADO DO JOGO
+       ===================================================== */
+
+    window.addEventListener(
+
+      "message",
+
+      ({
+        origin,
+        source,
+        data
+      }) => {
+
+        if (
+          origin !== location.origin
+          ||
+          source !== jogo.contentWindow
+          ||
+          data?.tipo !== "runway-resultado"
+        )
+          return;
+
+
+        if (
+          ![...fase.options]
+            .some(
+              opcao =>
+                opcao.value
+                ===
+                data.fase
+            )
+          ||
+          !Number.isInteger(
+            data.milissegundos
+          )
+          ||
+          data.milissegundos < 0
+        )
+          return;
+
+
+        const nome =
+          data.apelido
+            ?.trim();
+
+
+        if (
+          !nome
+          ||
+          !/^[\p{L}\p{N} _.-]{2,24}$/u
+            .test(nome)
+        )
+          return;
+
+
+        fase.value =
+          data.fase;
+
+
+        const pendentes =
+          JSON.parse(
+            localStorage.getItem(fila)
+            ??
+            "[]"
+          );
+
+
+        pendentes.push({
+
+          id:
+            Date.now()
+            +
+            "-"
+            +
+            Math.random(),
+
+          jogador,
+
+          nome,
+
+          fase:
+            data.fase,
+
+          tempo:
+            data.milissegundos
+        });
+
+
+        localStorage.setItem(
+
+          fila,
+
+          JSON.stringify(
+            pendentes
+          )
+        );
+
+
+        enviarResultados();
+      }
+    );
+
+
+    /* =====================================================
+       EVENTOS
+       ===================================================== */
+
+    fase.addEventListener(
+      "change",
+      carregar
+    );
+
+
+    carregar();
+
+    enviarResultados();
+
+
+    setInterval(
+      () => {
+
+        carregar();
+
+        enviarResultados();
+
+      },
+
+      15000
+    );
+
+  </script>
+
+</body>
+
+</html>
